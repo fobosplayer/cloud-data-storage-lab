@@ -1,0 +1,26 @@
+# Python bytecode & cache
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+
+# Virtual Environments (Standard names)
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# IDE Settings (Project-specific)
+**/.idea/
+**/.vscode/
+
+# Logs and Testing
+**/*.log
+**/.pytest_cache/
+**/data/
+
+# Sensitive Environment Variables
+**/.env*
+
+# Extra: OS-specific junk
+**/.DS_Store
+**/Thumbs.db
